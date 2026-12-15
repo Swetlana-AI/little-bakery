@@ -7,11 +7,11 @@ Little Loaf Bakery is a free, interactive bread baking simulator where you can e
 
 No timers to rush you, no currency, no ingredient shortages. Just the joy of baking.
 
-![Little Loaf Bakery Preview](little-loaf-bakery-preview.png)
+![Little Loaf Bakery Preview](https://raw.githubusercontent.com/Swetlana-AI/Swetlana-AI/main/previews/little-bakery.png)
 
 ## 🎮 Play Online
 
-[**Open Little Loaf Bakery**](https://swetlana-ai.github.io/little-loaf-bakery/)
+[**Open Little Loaf Bakery**](https://swetlana-ai.github.io/little-bakery/)
 
 No installation, registration or downloads required.
 
@@ -100,7 +100,7 @@ No frameworks, external libraries, APIs or backend infrastructure.
 Clone the repository:
 
 ```bash
-git clone https://github.com/swetlana-ai/little-loaf-bakery.git
+git clone https://github.com/swetlana-ai/little-bakery.git
 ```
 
 Open `index.html` in your browser.
